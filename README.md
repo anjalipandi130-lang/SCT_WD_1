@@ -1,16 +1,19 @@
-# Calculator Web Application
+# Aura Beauty
 
-A simple calculator built using HTML, CSS, and JavaScript.
+A responsive landing page built using HTML, CSS, and JavaScript.
 
 ## Features
-- Addition
-- Subtraction
-- Multiplication
-- Division
-- Clear Function
-- Delete Function
+- Fixed navigation bar
+- Hover effects on menu items
+- Active section highlighting
+- Responsive design
+- Smooth scrolling
 
 ## Technologies Used
-- HTML
-- CSS
+- HTML5
+- CSS3
 - JavaScript
+
+## Internship Task
+SkillCraft Technology - Task 01
+Responsive Landing Page
