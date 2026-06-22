@@ -1,3 +1,4 @@
+# SCT_WD_1
 # Aura Beauty
 
 A responsive landing page built using HTML, CSS, and JavaScript.
