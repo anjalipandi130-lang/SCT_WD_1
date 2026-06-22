@@ -1,2 +1,19 @@
-# SCT_WD_1
-Aura Beauty – Responsive Landing Page built using HTML, CSS and JavaScript. Features fixed navigation, smooth scrolling, hover effects and responsive design.
+#SCT_WD_1
+
+A responsive landing page built using HTML, CSS, and JavaScript.
+
+## Features
+- Fixed navigation bar
+- Hover effects on menu items
+- Active section highlighting
+- Responsive design
+- Smooth scrolling
+
+## Technologies Used
+- HTML5
+- CSS3
+- JavaScript
+
+## Internship Task
+SkillCraft Technology - Task 01
+Responsive Landing Page
