@@ -1,19 +1,16 @@
-#SCT_WD_1
+# Calculator Web Application
 
-A responsive landing page built using HTML, CSS, and JavaScript.
+A simple calculator built using HTML, CSS, and JavaScript.
 
 ## Features
-- Fixed navigation bar
-- Hover effects on menu items
-- Active section highlighting
-- Responsive design
-- Smooth scrolling
+- Addition
+- Subtraction
+- Multiplication
+- Division
+- Clear Function
+- Delete Function
 
 ## Technologies Used
-- HTML5
-- CSS3
+- HTML
+- CSS
 - JavaScript
-
-## Internship Task
-SkillCraft Technology - Task 01
-Responsive Landing Page

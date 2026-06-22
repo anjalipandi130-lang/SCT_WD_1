@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aura Beauty — Premium Makeup</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital@1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ═══════════════ NAVBAR ═══════════════ -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-lumi">Aura Beauty</span>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"   class="nav-link active">Home</a></li>
+        <li><a href="#about"  class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Collections</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══════════════ HERO ═══════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg">
+      <div class="orb orb-1"></div>
+      <div class="orb orb-2"></div>
+      <div class="orb orb-3"></div>
+      <div class="grid-lines"></div>
+    </div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="dot"></span> New Collection 2026
+      </div>
+      <h1 class="hero-title">
+        DISCOVER YOUR.<br>
+        <span class="title-italic">Perfect Beauty.</span><br>
+        STYLE.
+      </h1>
+      <p class="hero-sub">
+        Premium makeup crafted for every skin tone.<br>
+        Bold color. Lasting wear. Zero compromise.
+      </p>
+      <div class="hero-actions">
+        <a href="#services" class="btn-primary">Explore Collection</a>
+        <a href="#about" class="btn-ghost">Our Story ↓</a>
+      </div>
+
+      
+    </div>
+
+    <div class="hero-visual">
+      <div class="visual-ring ring-1"></div>
+      <div class="visual-ring ring-2"></div>
+      <img
+        src="https://i.pinimg.com/736x/8a/df/83/8adf830a8d85a731fa0bc2b81be5de5e.jpg"
+        alt="Premium makeup products flatlay"
+        class="hero-img"
+      >
+    
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ═══════════════ ABOUT / FEATURES ═══════════════ -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>01 / WHY Aura Beauty</span>
+        <span class="label-line"></span>
+      </div>
+      <h2 class="section-title">Beauty with <span class="teal">purpose</span></h2>
+      <p class="section-sub">Three principles that guide every formula we create.</p>
+
+      <div class="features-grid">
+
+        <div class="feature-card" data-index="01">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00D4B8" stroke-width="1.5"><path d="M12 2c4 4 6 7 6 11a6 6 0 1 1-12 0c0-4 2-7 6-11Z"/></svg>
+          </div>
+          <h3>Premium Ingredients</h3>
+          <p>Carefully selected ingredients for healthy , glowing skin .</p>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="feature-card" data-index="02">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00D4B8" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/></svg>
+          </div>
+          <h3>Long - Lasting Beauty</h3>
+          <p>Makeup that stays fresh and beautiful all day.</p>
+          <div class="card-glow"></div>
+        </div>
+
+        <div class="feature-card" data-index="03">
+          <div class="feature-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#00D4B8" stroke-width="1.5"><path d="M12 21s-7.5-4.6-10-9.3C.4 8.2 2.4 4.5 6 4.5c2.1 0 3.7 1.2 6 3.5 2.3-2.3 3.9-3.5 6-3.5 3.6 0 5.6 3.7 4 7.2C19.5 16.4 12 21 12 21Z"/></svg>
+          </div>
+          <h3>Skin - Friendly Product</h3>
+          <p>Gentle formulas suitable for every skin type.</p>
+          <div class="card-glow"></div>
+        </div>
+
+      </div>
+    </div>
+    <div class="about-orb"></div>
+  </section>
+
+  <!-- ═══════════════ COLLECTIONS ═══════════════ -->
+  <section class="services" id="services">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>02 / COLLECTIONS</span>
+        <span class="label-line"></span>
+      </div>
+      <h2 class="section-title">Explore our <span class="teal"> Beauty Collections</span></h2>
+      <p class="section-sub">Four worlds. One complexion story.</p>
+
+      <div class="cards-grid">
+
+        <div class="product-card">
+          <div class="card-img-wrap">
+            <img src="https://beautyunhyped.com/wp-content/uploads/2019/06/img_1570-013592114858023321298.jpeg?w=768" alt="Lip collection">
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn">View Shades</a>
+            </div>
+            
+          </div>
+          <div class="card-body">
+            <h3>Lip Collection</h3>
+            <p>Beautiful Lipstick shades for every occasion and style.</p>
+            <div class="card-footer">
+              
+             
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="card-img-wrap">
+            <img src="https://t3.ftcdn.net/jpg/03/71/52/88/360_F_371528842_FZy0G3kGqbPmKXpvrzd82aLJ0T2JZ3Kf.jpg" alt="Eye collection">
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn">View Shades</a>
+            </div>
+            
+          </div>
+          <div class="card-body">
+            <h3>Eye Makeup</h3>
+            <p>Eyeshadow palettes and eyeliners for stunning looks.</p>
+            <div class="card-footer">
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="card-img-wrap">
+            <img src="https://st2.depositphotos.com/1022665/6218/i/450/depositphotos_62186269-stock-photo-young-woman-applying-make-up.jpg" alt="Skincare base collection">
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn">View Shades</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Face Essentials</h3>
+            <p>Foundation, concealer and blush for a Flawless finish.</p>
+            <div class="card-footer">
+              
+            </div>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="card-img-wrap">
+            <img src="https://cosmeticsrus-ltd.co.uk/wp-content/uploads/2023/05/Makeup-hero_114707577.jpg" alt="Glow collection">
+            <div class="card-overlay">
+              <a href="#" class="overlay-btn">View Shades</a>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Beauty Tools</h3>
+            <p>Brushes and accessories for easy makeup application.</p>
+            <div class="card-footer">
+              
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════ CONTACT / FOOTER ═══════════════ -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="section-label">
+        <span class="label-line"></span>
+        <span>03 / STAY CONNECTED</span>
+        <span class="label-line"></span>
+      </div>
+      <h2 class="section-title">Get <span class="teal">early access</span></h2>
+      <p class="section-sub">New drops, exclusive offers, beauty guides — straight to your inbox.</p>
+
+      <form class="newsletter-form" onsubmit="handleSubmit(event)">
+        <div class="input-wrap">
+          <input type="email" id="emailInput" placeholder="your@email.com" required>
+          <button type="submit" class="btn-primary">Subscribe</button>
+        </div>
+        <p class="form-note">No spam. Unsubscribe any time. 🖤</p>
+      </form>
+
+      <div class="contact-links">
+        <a href="#" class="contact-social">Instagram</a>
+        <span class="cdot">·</span>
+        <a href="#" class="contact-social">TikTok</a>
+        <span class="cdot">·</span>
+        <a href="#" class="contact-social">Pinterest</a>
+      </div>
+    </div>
+    <div class="contact-orb"></div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">Aura Beauty</span>
+      <p class="footer-copy">© 2026 Aura Beauty. All rights reserved.</p>
+      <div class="footer-links">
+        
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
